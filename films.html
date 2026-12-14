@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Лабораторная на Bootstrap 5: страница фильмов ЦВТ — новинки, жанры и телеканалы.">
+    <title>Фильмы — лабораторная на Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-semibold" href="films.html">
+            <img src="img/sign.png" alt="" width="37" height="36">
+            <span>ВидеоСервис</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <form class="d-flex gap-2 my-3 my-lg-0 ms-lg-4" role="search">
+                <label class="visually-hidden" for="search">Поиск по фильмам</label>
+                <input class="form-control" id="search" name="search" type="search" placeholder="Поиск...">
+                <button class="btn btn-danger" type="submit">Найти</button>
+            </form>
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="#films">Фильмы</a></li>
+                <li class="nav-item"><a class="nav-link" href="#genres">Жанры</a></li>
+                <li class="nav-item"><a class="nav-link" href="#channels">Телеканалы</a></li>
+            </ul>
+            <a class="btn btn-outline-light ms-lg-3" href="https://lirkosch.github.io/videoservice/login.html">Войти</a>
+        </div>
+    </div>
+</nav>
+
+<header class="hero text-white">
+    <div class="container py-5">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <p class="text-uppercase small letter-spacing mb-2 opacity-75">Онлайн-кинотеатр</p>
+                <h1 class="display-6 fw-bold mb-3">Фильмы, жанры и телеканалы</h1>
+                <p class="lead mb-0 opacity-75">
+                    Учебная страница на Bootstrap 5: сетка, навбар с поиском, карточки и адаптив
+                    без единой строки своего JavaScript.
+                </p>
+            </div>
+            <div class="col-lg-4 d-none d-lg-block text-end">
+                <img class="img-fluid rounded-3 shadow" src="img/picture.png" alt="Постер мультфильма «Мульт в кино»"
+                     width="280" height="370" loading="lazy">
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="flex-grow-1">
+
+    <section class="py-5" id="films" aria-labelledby="films-title">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+                <h2 class="h3 mb-0" id="films-title">🔥 Новинки</h2>
+                <a class="btn btn-sm btn-outline-secondary" href="#channels">Смотреть телеканалы</a>
+            </div>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <img class="poster card-img-top" src="img/picture.png" alt="Котёнок из мультфильма «Мульт в кино»"
+                             width="280" height="370" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="h6 card-title">Мульт в кино. Выпуск 103. Некогда грустить</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Новые серии любимых мультфильмов и истории о том, как важно не унывать.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <img class="poster card-img-top" src="img/batman.png" alt="Бэтмен в костюме"
+                             width="280" height="370" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="h6 card-title">Новый Бэтмэн</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Детективная история о молодом герое, который учится отличать правосудие от мести.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <img class="poster card-img-top" src="img/holywood.png" alt="Холмы Голливуда"
+                             width="280" height="370" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="h6 card-title">Однажды... В Голливуде</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Актёр Рик Далтон и его дублёр Клифф Бут ищут место в меняющемся мире кино.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <img class="poster card-img-top" src="img/sluts.png" alt="Девушка в солнцезащитных очках"
+                             width="280" height="370" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="h6 card-title">Стриптизёршы</h3>
+                            <p class="card-text small text-secondary mb-0">
+                                Драма о команде танцовщиц, которая решает провернуть собственное дело.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white" id="genres" aria-labelledby="genres-title">
+        <div class="container">
+            <h2 class="h3 mb-4" id="genres-title">Жанры</h2>
+            <div class="row row-cols-2 row-cols-lg-4 g-3">
+                <div class="col">
+                    <div class="genre genre--comedy rounded-3 h-100">
+                        <span class="genre__emoji" aria-hidden="true">😃</span>
+                        <p class="mb-0 fw-medium">Комедии</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="genre genre--drama rounded-3 h-100">
+                        <span class="genre__emoji" aria-hidden="true">😭</span>
+                        <p class="mb-0 fw-medium">Драмы</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="genre genre--fantasy rounded-3 h-100">
+                        <span class="genre__emoji" aria-hidden="true">👽</span>
+                        <p class="mb-0 fw-medium">Фантастика</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="genre genre--horror rounded-3 h-100">
+                        <span class="genre__emoji" aria-hidden="true">👻</span>
+                        <p class="mb-0 fw-medium">Ужасы</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5" id="channels" aria-labelledby="channels-title">
+        <div class="container">
+            <h2 class="h3 mb-4" id="channels-title">Телеканалы</h2>
+            <div class="row row-cols-2 row-cols-md-4 g-4">
+                <div class="col">
+                    <div class="channel card h-100 border-0 shadow-sm">
+                        <div class="card-body d-flex align-items-center justify-content-center">
+                            <img src="img/1st.png" alt="Логотип Первого канала" width="50" height="64" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="channel card h-100 border-0 shadow-sm">
+                        <div class="card-body d-flex align-items-center justify-content-center">
+                            <img src="img/2x2.png" alt="Логотип телеканала 2x2" width="114" height="49" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="channel card h-100 border-0 shadow-sm">
+                        <div class="card-body d-flex align-items-center justify-content-center">
+                            <img src="img/rbc.png" alt="Логотип РБК" width="54" height="54" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="channel card h-100 border-0 shadow-sm">
+                        <div class="card-body d-flex align-items-center justify-content-center">
+                            <img src="img/amedia.png" alt="Логотип Amedia" width="64" height="64" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="bg-dark text-white-50 py-4 mt-auto">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-md-3">
+                <img src="img/Vector.png" alt="Логотип HTC" width="32" height="64">
+            </div>
+            <div class="col-md-9">
+                <address class="mb-0 small">
+                    <p class="mb-1">
+                        426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246
+                        (ДК «Металлург»)
+                    </p>
+                    <p class="mb-1">
+                        <a class="link-light" href="tel:+73412938861">+7&nbsp;(3412)&nbsp;93&#8209;88&#8209;61</a>,
+                        <a class="link-light" href="tel:+73412432929">43&#8209;29&#8209;29</a>
+                    </p>
+                    <a class="link-light" href="https://htc-cs.ru">htc-cs.ru</a>
+                </address>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+</html>
